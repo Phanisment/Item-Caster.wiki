@@ -4,4 +4,4 @@ Additional Condition and Mechanic for MythicMobs.
 
 |Condition|Type|Description|
 |---|---|---|
-|`AttackCooldown`|Boolean|Checks if caster attack is cooldown|
+|[`AttackCooldown`]()|Boolean|Checks if caster attack is cooldown|
