@@ -1,4 +1,3 @@
-# Item Caster Wiki's
 This wiki explains how the Item Caster plugin works, including its mechanics, conditions, and NBT structure used in the plugin.
 
 ## NBT Structure
