@@ -4,7 +4,7 @@ Additional Condition and Mechanic for MythicMobs.
 
 |Condition|Type|Description|
 |---|---|---|
-|[`AttackCooldown`](https://github.com/Phanisment/Item-Caster/wiki/MythicMob/_edit#attack-cooldown)|Boolean|Checks if caster attack is cooldown|
+|[`AttackCooldown`](https://github.com/Phanisment/Item-Caster/wiki/MythicMob#attack-cooldown)|Boolean|Checks if caster attack is cooldown|
 
 ### Attack Cooldown
 This condition checks whether the target player's attack is on cooldown or not. If the attack cooldown is active, the condition can trigger specific actions or prevent others.
