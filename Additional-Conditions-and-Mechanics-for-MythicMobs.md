@@ -1,9 +1,9 @@
-Additional Condition and Mechanic for MythicMobs.
+This wiki explains additional conditions and mechanics introduced by the plugin for MythicMobs integration.
 
 ## Conditions
 
-|Condition|Type|Description|
-|---|---|---|
+|Condition                                                                                   |Type   |Description                        |
+|--------------------------------------------------------------------------------------------|-------|-----------------------------------|
 |[`AttackCooldown`](https://github.com/Phanisment/Item-Caster/wiki/MythicMob#attack-cooldown)|Boolean|Checks if caster attack is cooldown|
 
 ### Attack Cooldown
@@ -20,3 +20,7 @@ Conditions:
 ```
 
 ## Mechanics
+
+|Mechanic|Description|
+|--------|-----------|
+|        |           |
