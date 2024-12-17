@@ -4,7 +4,7 @@ This wiki explains how the Item Caster plugin works, including its mechanics, co
 ## NBT Structure
 The NBT data structure used by the plugin is as follows:
 ```json5
-/give @s stone_sword{
+{
   Artifact: [
     {skill: "Slash", activator: "left_click"},
     {skill: "Dash", activator: "right_click", cooldown: 20},
@@ -19,6 +19,11 @@ The NBT data structure used by the plugin is as follows:
 |`activator`|String |How the skill is activated (e.g., `left_click`, `right_click`).   |       |
 |`power`    |Float  |Multiplier for the skill's damage if `poweraffectsdamage` is true.|1.0F   |
 |`cooldown` |Integer|The cooldown time in ticks before the skill can be used again.    |       |
+
+### How to get the item
+```
+/give @s stone_sword{Artifact:[{skill:"Slash", activator:"left_click"}]}
+```
 
 ## How to Use in Other Plugin
 ### ItemsAdder Integration
