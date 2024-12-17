@@ -16,7 +16,7 @@ This condition checks whether the target player's attack is on cooldown or not. 
 - Here’s an example of how to use the `attackCooldown` condition:
 ```yml
 Conditions:
-- attackCooldown: false  # Checks if the player's attack is not on cooldown
+- attackCooldown false  # Checks if the player's attack is not on cooldown
 ```
 
 ## Mechanics
