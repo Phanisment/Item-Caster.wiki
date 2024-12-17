@@ -4,7 +4,7 @@ This wiki explains how the Item Caster plugin works, including its mechanics, co
 ## NBT Structure
 The NBT data structure used by the plugin is as follows:
 ```json5
-{
+/give @s stone_sword{
   Artifact: [
     {skill: "Slash", activator: "left_click"},
     {skill: "Dash", activator: "right_click", cooldown: 20},
