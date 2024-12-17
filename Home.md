@@ -5,7 +5,7 @@ This wiki explains how the Item Caster plugin works, including its mechanics, co
 The NBT data structure used by the plugin is as follows:
 ```json5
 {
-  ItemCaster: [
+  Artifact: [
     {skill: "Slash", activator: "left_click"},
     {skill: "Dash", activator: "right_click", cooldown: 20},
     {skill: "Throw_Knife", activator: "drop", power: 2, cooldown: 80}
@@ -29,7 +29,7 @@ items:
     displayname: "example"
     nbt: |
       {
-        ItemCaster: [
+        Artifact: [
           {skill: "Slash", activator:"left_click"}
         ]
       }
