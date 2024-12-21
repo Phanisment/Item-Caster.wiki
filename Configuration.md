@@ -8,3 +8,5 @@ items:
         CustomModelData:1
       }
 ```
+
+in the future i will add more configuration.
