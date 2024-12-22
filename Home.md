@@ -1,7 +1,7 @@
 # Item Caster Plugin Documentation
 This wiki explains how the Item Caster plugin works, including its mechanics, conditions, and NBT structure used in the plugin.
 
-If you search for configuration, [here]().
+If you search for configuration, [here](https://github.com/Phanisment/Item-Caster/wiki/Configuration).
 
 ## NBT Structure
 The NBT data structure used by the plugin is as follows:
