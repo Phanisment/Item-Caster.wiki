@@ -41,22 +41,22 @@ The Activator defines how a skill is triggered. Below is a list of available act
 |`DROP`       |Triggered when the player drops an item.     |
 |`PICKUP`     |Triggered when the player picks up an item.  |
 |`CHANGE_SLOT`|Triggered when the player change hotbar slot.|
-|`LOGIN`      |Triggered when the player login.             |
-|`QUIT`       |Triggered when the player quit.              |
+|`LOGIN`      |Triggered when the player logs in.           |
+|`QUIT`       |Triggered when the player logs out.          |
 |`TICK`       |Triggered on every game tick (timed event).  |
 
 ## Question & Answer
 
-- Q: How to get the item with nbt?
-- A: Like this.
+- Q: How do I give an item with specific NBT?
+- A: Use the following command:
 ```
 /give @s stone_sword{Artifact:[{skill:"Slash", activator:"left_click"}]}
 ```
 
 ---
 
-- Q: How to add more than 1 skill?
-- A: Assume there are no spaces because it is only to clarify the example.
+- Q: How can I add more than one skill?
+- A: You can add multiple skills as shown below:
 ```
 /give @s stone_sword{
   Artifact: [
