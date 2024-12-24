@@ -86,7 +86,7 @@ items:
   - [List all Hide Flags](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html)
 - `options`: Additional item options, such as modeldata or unbreakable.
   - I will add more configuration in this section.
-  - [List all Options](https://github.com/Phanisment/Item-Caster/wiki/Configuration-Guide/_edit#options-list)
+  - [List all Options](https://github.com/Phanisment/Item-Caster/wiki/Configuration-Guide#options-list)
 - `abilities`: A list of skills associated with the item, each with an activator, optional cooldown, and damage multiplier.
   - [List all Activator](https://github.com/Phanisment/Item-Caster/wiki#activator)
 
