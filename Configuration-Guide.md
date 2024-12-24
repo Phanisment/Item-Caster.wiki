@@ -77,7 +77,7 @@ items:
   - [List all Items](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 - `displayname`: The custom name displayed for the item.
 - `lore`: A list of strings representing the item's lore (description).
-- `nbt`: Custom NBT data merged into the item..
+- `nbt`: Custom NBT data merged into the item.
 - `enchantments`: A list of enchantments applied to the item, with their levels (e.g., `sharpness 1`).
   - [List all Enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
 - `attributes`: Custom attributes for the item, such as attack speed or damage.
