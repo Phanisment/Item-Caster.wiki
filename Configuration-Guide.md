@@ -82,7 +82,7 @@ items:
 
 ## Configuration Breakdown
 ### Enchantments
-- Format: `<enchantment> <level>``
+- Format: `<enchantment> <level>`
 - Example:
 ```yaml
 enchantments:
@@ -91,7 +91,7 @@ enchantments:
 ```
 
 ### Attributes
-- Format: `<attribute_name> <value>``
+- Format: `<attribute_name> <value>`
 - Example:
 ```yml
 attributes:
