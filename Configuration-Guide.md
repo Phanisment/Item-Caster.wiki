@@ -1,5 +1,14 @@
 This guide explains the configuration format for the Item Caster plugin, including all supported options and their structures.
 
+## File Configuration 
+The configuration files are located in:
+```
+plugins/ItemCaster/items
+```
+
+- You can create multiple configuration files.
+- Each file can define multiple items.
+
 ## Configuration Format
 Below is the general structure for configuring items in the plugin:
 ```yml
