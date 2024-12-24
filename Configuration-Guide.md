@@ -40,6 +40,7 @@ items:
 ```
 
 ## Example Configuration
+Here is an example of a configured item:
 ```yml
 items:
   test_item:
