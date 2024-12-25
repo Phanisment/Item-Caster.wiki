@@ -70,3 +70,5 @@ The Activator defines how a skill is triggered. Below is a list of available act
 
 - Q: ...
 - A: ?
+
+## Commands & Permission
