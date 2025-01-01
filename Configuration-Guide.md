@@ -136,3 +136,25 @@ abilities:
 ```
 
 ## Options List
+
+## Mythicmobs & ItemsAdder Item
+In version 1.1.1 added support for use other plugin custom item in this plugin.
+
+### MythicMobs:
+```yml
+items:
+  item_id:
+    type: mythicmobs:SkeletonKingSword
+```
+
+### ItemsAdder:
+```yml
+items:
+  item_id:
+    type: itemsadder:<namespace>:<item id>
+```
+
+it will be like this
+```yml
+type: itemsadder:_iainternal:icon_cancel
+```
