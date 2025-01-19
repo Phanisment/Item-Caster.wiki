@@ -31,7 +31,7 @@ items:
     enchantments:  
     - <enchantment> <level>  
     attributes:
-    - <attribute_name> <value>  
+    - <attribute_name> <value> <slot>
     hideflags:
     - <flag_name>
     options:
@@ -63,7 +63,7 @@ items:
     enchantments:
     - sharpness 1
     attributes:
-    - attack_speed 6
+    - attack_speed 6 hand
     hideflags:
     - HIDE_UNBREAKABLE
     options:
