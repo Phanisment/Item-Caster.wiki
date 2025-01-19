@@ -8,11 +8,11 @@
 
 </details>
 
-<details close><summary>General Language</summary>
-Indonesia Translation:
+<details close><summary>Indonesia Version</summary>
+
 - Utama
 - Konfigurasi
- - Biasa
- - Item
+  - Biasa
+  - Item
 - Penggunaan NBT
 </details>
