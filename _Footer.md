@@ -10,7 +10,7 @@
 
 <details close><summary>Indonesia Version</summary>
 
-- Utama
+- [Utama](https://github.com/Phanisment/Item-Caster/wiki/Utama)
 - Konfigurasi
   - Biasa
   - Item
