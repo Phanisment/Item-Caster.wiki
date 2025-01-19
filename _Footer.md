@@ -13,6 +13,6 @@
 - [Utama](https://github.com/Phanisment/Item-Caster/wiki/Utama)
 - Konfigurasi
   - Biasa
-  - Item
+  - [Item](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi-Item)
 - Penggunaan NBT
 </details>
