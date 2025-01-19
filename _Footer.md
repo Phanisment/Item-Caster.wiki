@@ -4,7 +4,7 @@
 - Configuration
   - Basic
   - Item
-- Use of NBt
+- Use of NBT
 
 </details>
 
