@@ -88,7 +88,7 @@ items:
 ### type:
 - Jenis dasar item (misalnya, `STONE`, `DIAMOND_SWORD`).
 ### displayname:
-Nama yang akan di gunakan oleh item tersebut.
+- Nama yang akan di gunakan oleh item tersebut.
 ### lore:
 - Menambah lore dari item.
 ### nbt:
