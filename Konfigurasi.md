@@ -32,7 +32,7 @@ Awalan untuk pesan perintah atau hal lain yang ada di plugin.
 ### test_item
 Konfigurasi untuk mengubah penampilan brang ataupun nama
 
-Konfigurasi ini juga dapat memakai barang di luar dari barang vanilla, lihat di sini untuk lebih jelas nya.
+Konfigurasi ini juga dapat memakai barang di luar dari barang vanilla, lihat [di sini](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi#jenis-barang) untuk lebih jelas nya.
 
 ### abilities
 Untuk sekarang hanya untuk menambahkan skill ke deskripsi barang
