@@ -100,6 +100,7 @@ items:
       activator: <activator_id>
       cooldown: <cooldown_in_ticks>
       power: <damage_multiplier>
+      signal: <signal_name>
       show_in_lore: <true_or_false>
       variabel:
         <variabel_name>: <variabel_value>
@@ -160,20 +161,17 @@ items:
 
 - `hideflags`: Menyembunyikan flag pada item. Lihat daftar [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/ItemMeta.html)
 
-### abilities:
-- Menambahkan kemampuan di barang tersebut.
+`abilities`
+- Menambahkan kemampuan pada item. Lihat detail nya [di sini]().
 
-# Kompatibel
-Ini adalah list fitur yang memerlukan plugin lain untuk bekerja.
+# Kompatibilitas
+Fitur yang memerlukan plugin lain untuk berfungsi.
 
-## Jenis Barang
-Untuk struktur konfigurasi `type`/`item` terdapat prefix yang dapat di gunakan seperti:
-- `itemsadder`
-- `mythicmobs`
+## Jenis Item
+- `itemsadder`: Menggunakan item dari ItemsAdder.
+- `mythicmobs`: Menggunakan item dari MythicMobs.
 
-prefix tersebut akan menentukan barang kustom dari plugin lain dan di ubah dengan konfigurasi di plugin ini.
-
-Contoh:
+Contoh Konfigurasi:
 
 `MythicMobs`
 ```yml
