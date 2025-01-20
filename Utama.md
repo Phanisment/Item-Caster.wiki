@@ -19,18 +19,13 @@ Alias dari printah `/ItemCaster` adalah sebagai berikut
 > - `<>`: Menandakan bahwa argumen ini di perlukan dan tidak boleh kosong
 > - `[]`: Menandakan bahwa argumen ini tidak perlu di isi dan boleh di biarkan kosong
 
-### /ic reload
-- Untuk memuat ulang Konfigurasi item dan konfigurasi biasa.
+`/ic reload` - Untuk memuat ulang Konfigurasi item dan konfigurasi biasa.
 
-### /ic get <id item>
-- Memberi Custom Item dari konfigurasi ke pengirim.
+`/ic get <id item>` - Memberi Custom Item dari konfigurasi ke pengirim.
 
-### /ic give <tujuan> <jumlah>
-- Memberi Custom Item dari konfigurasi ke player yang ingin di tuju dan dapat di atur jumlah nya berapa.
+`/ic give <tujuan> <jumlah>` - Memberi Custom Item dari konfigurasi ke player yang ingin di tuju dan dapat di atur jumlah nya berapa.
 
-### /ic test <skill> <activator> [-c <jumlah>] [-p <jumlah>]
-- Memberikan item untuk testing skill melewati item untuk argumen `-c` dan `-p` adalah Cooldown dan Power, yang akan menentukan cooldown atau kekuatan dari skill tersebut.
+`/ic test <skill> <activator> [-c <jumlah>] [-p <jumlah>]` - Memberikan item untuk testing skill melewati item untuk argumen `-c` dan `-p` adalah Cooldown dan Power, yang akan menentukan cooldown atau kekuatan dari skill tersebut.
 
 ## Izin(Permissions)
-### itemcaster.admin
-- Izin ini hanya untuk memblokir member dari command admin yang ada di plugin ini.
+`itemcaster.admin` - Izin ini hanya untuk memblokir member dari command admin yang ada di plugin ini.
