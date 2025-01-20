@@ -7,18 +7,29 @@ Dokumentasi ini menjelaskan cara mengkonfigurasi plugin Item Caster.
 # Thanks for download this plugin, if you has
 # questions or error, just ask me in discord.
 
+# Recomemend to check the wiki this plugin:
+# https://github.com/Phanisment/Item-Caster/wiki
+
+# The prefix message this plugin.
 prefix: '<gradient:#62A5DF:#375DB2>ItemCaster</gradient> | '
 
+# You can modify this configuration
+# if you want change appearance test item.
 item_test:
   item: stick
   displayname: '<white>Test Item</white>'
   modeldata: 1
 
+# If true, will reload the configuration when
+# mythicmobs is reload using `/mm reload`.
+auto_reload: true
+
+# For further information, see in the wiki.
 abilities:
   lore:
   - ''
   - '<color:#4b287d>{skill}</color> <dark_gray>- {activator} |</dark_gray> <color:#316194>{cooldown}</color> '
-  - '<dark_gray>atk:</dark_gray> <color:#c22542>{var.damage}</color>'# 
+  - '<dark_gray>atk:</dark_gray> <color:#c22542>{var.damage}</color>'
 ```
 
 > [!TIP]
