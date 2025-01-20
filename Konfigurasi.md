@@ -21,7 +21,7 @@ item_test:
   modeldata: 1
 
 # If true, will reload the configuration when
-# mythicmobs is reload using `/mm reload`.
+# plugin mythicmobs is reload using `/mm reload`.
 auto_reload: true
 
 # For further information, see in the wiki.
@@ -43,6 +43,9 @@ abilities:
 `test_item`
 - Konfigurasi untuk mengubah tampilan dan nama item.
 - Dapat menggunakan item selain item vanilla. Lihat lebih lanjut [di sini](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi#jenis-barang)
+
+`auto_reload`
+- Jika true, maka akan reload saat plugin mythicmobs reload menggunakan `/mm reload`
 
 `abilities`
 - Menambahkan deskripsi kemampuan pada item.
