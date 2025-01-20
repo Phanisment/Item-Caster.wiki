@@ -1,7 +1,7 @@
 <details open><summary>General Language</summary>
 
 - Main
-- Item Ability
+- Ability
   - Variable
   - Activator
 - Configuration
@@ -15,7 +15,7 @@
 <details close><summary>Indonesia Version</summary>
 
 - [Utama](https://github.com/Phanisment/Item-Caster/wiki/Utama)
-- Kemampuan Barang
+- Kemampuan
 - Konfigurasi
   - Biasa
   - [Barang](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi-Item)
