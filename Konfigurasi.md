@@ -161,3 +161,25 @@ Jika kamu memakai perangkat lunak PaperMc maka kamu harus lihat yang ini. [Attri
 
 ### abilities:
 - Menambahkan kemampuan di barang tersebut.
+
+# Kompatibel
+Ini adalah list fitur yang memerlukan plugin lain untuk bekerja.
+
+## Jenis Barang
+Untuk struktur konfigurasi `type`/`item` terdapat prefix yang dapat di gunakan seperti:
+- `itemsadder`
+- `mythicmobs`
+
+prefix tersebut akan menentukan barang kustom dari plugin lain dan di ubah dengan konfigurasi di plugin ini.
+
+Contoh:
+
+`MythicMobs`
+```yml
+type: mythicmobs:<id>
+```
+
+`ItemsAdder`
+```yml
+type: itemsadder:<namespace>:<id>
+```
