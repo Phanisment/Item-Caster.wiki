@@ -27,5 +27,10 @@ Alias dari printah `/ItemCaster` adalah sebagai berikut
 
 `/ic test <skill> <activator> [-c <jumlah>] [-p <jumlah>]` - Memberikan item untuk testing skill melewati item untuk argumen `-c` dan `-p` adalah Cooldown dan Power, yang akan menentukan cooldown atau kekuatan dari skill tersebut.
 
+**Alias Perintah(Command Aliases)**
+- `/ic reload`: `/ic r`
+- `/ic get`: `/ic g`
+- `/ic test`: `/ic t`
+
 ## Izin(Permissions)
 `itemcaster.admin` - Izin ini hanya untuk memblokir member dari command admin yang ada di plugin ini.
