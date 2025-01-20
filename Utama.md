@@ -39,4 +39,5 @@ Untuk perintah alias tidak akan muncul di tab completion.
 - `/ic test`: `/ic t`
 
 ## Izin(Permissions)
-`itemcaster.admin` - Izin ini hanya untuk memblokir member dari command admin yang ada di plugin ini.
+`itemcaster.admin`
+- Izin ini hanya untuk memblokir member dari command admin yang ada di plugin ini.
