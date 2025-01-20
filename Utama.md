@@ -21,7 +21,7 @@ Alias dari printah `/ItemCaster` adalah sebagai berikut
 
 `/ic reload` - Untuk memuat ulang Konfigurasi item dan konfigurasi biasa.
 
-`/ic get <id item>` - Memberi Custom Item dari konfigurasi ke pengirim.
+`/ic get <id item> [jumlah]` - Memberi Custom Item dari konfigurasi ke pengirim.
 
 `/ic give <tujuan> <jumlah>` - Memberi Custom Item dari konfigurasi ke player yang ingin di tuju dan dapat di atur jumlah nya berapa.
 
