@@ -2,7 +2,7 @@
 
 Wiki ini akan menjelaskan bagaimana cara kerja dan kegunaan dari plugin ini seperti Mekanik, Kondisi, Konfigurasi, dan NBT.
 
-Untuk Tutorial Konfigurasi kamu bisa lihat di sini.
+Untuk Tutorial Konfigurasi kamu bisa lihat [di sini](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi).
 
 ## Printah(Commands)
 Alias dari printah `/ItemCaster` adalah sebagai berikut
