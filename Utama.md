@@ -23,7 +23,7 @@ Alias dari printah `/itemcaster` adalah sebagai berikut
 - Untuk memuat ulang Konfigurasi item dan konfigurasi biasa.
 
 `/ic get <item> [jumlah]`
-- Memberi Custom Item dari konfigurasi ke pengirim.
+- Memberi Custom Item dari konfigurasi ke pengguna.
 
 `/ic give <player> <item> [jumlah]`
 - Memberi Custom Item dari konfigurasi ke player yang ingin di tuju dan dapat di atur jumlah nya berapa.
