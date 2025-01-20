@@ -11,7 +11,7 @@ Alias dari printah `/itemcaster` adalah sebagai berikut
 - `icaster`
 - `itemc`
 - `icast`
-- |ic`
+- `ic`
 
 
 > [!NOTE] 
