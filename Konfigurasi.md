@@ -1,6 +1,41 @@
 # Konfigurasi
+Hanya menjelaskan Konfigurasi biasa.
 
+`config.yml`
+```yml
+# © Phanisment | 2025
+# Thanks for download this plugin, if you has
+# questions or error, just ask me in discord.
 
+prefix: '<gradient:#62A5DF:#375DB2>ItemCaster</gradient> | '
+
+item_test:
+  item: stick
+  displayname: '<white>Test Item</white>'
+  modeldata: 1
+
+abilities:
+  lore:
+  - ''
+  - '<color:#4b287d>{skill}</color> <dark_gray>- {activator} |</dark_gray> <color:#316194>{cooldown}</color> '
+  - '<dark_gray>atk:</dark_gray> <color:#c22542>{var.damage}</color>'# 
+```
+
+> [!TIP]
+> Jika ingin membuat teks berwarna aku saran kan menggunakan format pewarnaan teks dengan memakai api Adventure, kalian bisa lihat apa saja format warna nya [di sini](https://docs.advntr.dev/minimessage/format).
+> 
+> Teks format ini bisa di gunakan di konfigurasi item juga atau di fitur lain nya.
+
+### prefix
+Awalan untuk pesan perintah atau hal lain yang ada di plugin.
+
+### test_item
+Konfigurasi untuk mengubah penampilan brang ataupun nama
+
+Konfigurasi ini juga dapat memakai barang di luar dari barang vanilla, lihat di sini untuk lebih jelas nya.
+
+### abilities
+Untuk sekarang hanya untuk menambahkan skill ke deskripsi barang
 
 # Barang
 Ini akan menjelaskan bagaimana struktur konfigurasi barang dari plugin ini bekerja.
@@ -11,7 +46,7 @@ Konfigurasi ini akan berlokasi di
 plugins/ItemCaster/items
 ```
 
-Aturan dari pembuat file nya sebagi berikut:
+Aturan dari pembuatan file nya sebagi berikut:
 - Tidak boleh memiliki jarak di setiap nama file nya dan hanya bisa menggunakan `_` ataupun `-`.
 - Jika extension file nya bukan `.yml` maka akan tidak akan terdeteksi.
 
@@ -90,21 +125,39 @@ items:
 ```
 
 ## Kegunaan
-### <item_id>:
-- Id dari item tersebut untuk tersebut.
-### type:
-- Jenis dasar item (misalnya, `STONE`, `DIAMOND_SWORD`).
+`<item_id>` 
+- Id dari barang tersebut untuk tersebut.
+
+### type 
+- Jenis dasar barang (misalnya, `STONE`, `DIAMOND_SWORD`).
+
+Ini untuk list jenis brang yang ada. [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+
 ### displayname:
-- Nama yang akan di gunakan oleh item tersebut.
+- Nama yang akan di gunakan oleh barang tersebut.
+
 ### lore:
-- Menambah lore dari item.
+- Menambah certia/deskripsi dari barang.
+
 ### nbt:
-- Custom nbt yang akan di tambahkan ke item tersebut.
+- Kustom NBT yang akan di tambahkan ke barang tersebut.
+
+Jika kamu tidak tau apa itu nbt kamu bisa lihat [wiki di sini](https://minecraft.wiki/w/NBT_format).
+
 ### enchantments:
-- List dari enchantment dari item tersebut.
+- Enchantment dari barang tersebut.
+
+Ini adalah list enchantments yang ada. [Enchantment](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
+
 ### attributes:
-- Menambahkan Custom attributes yang ada di item tersebut.
+- Menambahkan Kustom attributes yang ada di barang tersebut.
+
+Ini adalah list attributes yang ada. [Attribute](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/attribute/Attribute.html)
+
+Jika kamu memakai perangkat lunak PaperMc maka kamu harus lihat yang ini. [Attribute](https://jd.papermc.io/paper/1.20.6/org/bukkit/attribute/Attribute.html)
+
 ### hideflags
-- Menyembunyikan Flag yang ada di item.
+- Menyembunyikan Flag yang ada di barang.
+
 ### abilities:
-- Menambahkan ability di item tersebut.
+- Menambahkan kemampuan di barang tersebut.
