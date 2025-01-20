@@ -19,6 +19,8 @@
 <details close><summary>Indonesia</summary>
 
 - [Utama](https://github.com/Phanisment/Item-Caster/wiki/Utama)
+  - [Printah](https://github.com/Phanisment/Item-Caster/wiki/Utama#printahcommands)
+  - [Izin](https://github.com/Phanisment/Item-Caster/wiki/Utama#izinpermissions)
 - Kemampuan
   - Variable
   - Aktivator
