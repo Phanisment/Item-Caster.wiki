@@ -27,9 +27,7 @@ auto_reload: true
 # For further information, see in the wiki.
 abilities:
   lore:
-  - ''
-  - '<color:#4b287d>{skill}</color> <dark_gray>- {activator} |</dark_gray> <color:#316194>{cooldown}</color> '
-  - '<dark_gray>atk:</dark_gray> <color:#c22542>{var.damage}</color>'
+  - '<color:#4b287d>{skill}</color> <dark_gray>- {activator} |</dark_gray> <color:#316194>{cooldown}</color>'
 ```
 
 > [!TIP]
