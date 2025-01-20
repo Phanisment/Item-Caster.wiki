@@ -1,4 +1,9 @@
-Ini akan menjelaskan bagaimana struktur konfigurasi item dari plugin ini bekerja.
+# Konfigurasi
+
+
+
+# Barang
+Ini akan menjelaskan bagaimana struktur konfigurasi barang dari plugin ini bekerja.
 
 ## File Konfigurasi
 Konfigurasi ini akan berlokasi di
@@ -15,7 +20,7 @@ Hal apa saja yang bisa kamu lakukan dengan file ini:
 - Setiap file dapat memiliki lebih dari 1 item
 
 ## Format Konfigurasi
-Di bawah ini adalah struktur konfigurasi item untuk plugin ini.
+Di bawah ini adalah struktur konfigurasi barang untuk plugin ini.
 ```yml
 items:
   <item_id>:
@@ -41,6 +46,7 @@ items:
       activator: <activator_id>
       cooldown: <cooldown_in_ticks>
       power: <damage_multiplier>
+      show_in_lore: <true_or_false>
       variabel:
         <variabel_name>: <variabel_value>
   <item id>:
@@ -48,7 +54,7 @@ items:
 ```
 
 ## Contoh Konfigurasi
-Ini adalah contoh dari konfigurasi item.
+Ini adalah contoh dari konfigurasi barang.
 ```yml
 items:
   test_item:
@@ -72,6 +78,7 @@ items:
     abilities:
     - skill: slash
       activator: left_click
+      show_in_lore: true
       variable:
         damage: 4
     - skill: berserk
