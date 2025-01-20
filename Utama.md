@@ -1,7 +1,7 @@
 # Item Caster Plugin Dokumentasi(Bahasa Indonesia)
 
 > [!WARNING]
-> Di rekomendasikan untuk membaca [versi bahasa umum](https://github.com/Phanisment/Item-Caster/wiki), di karenakan versi bahasa ini akan telat untuk pembaruan nya.
+> Di rekomendasikan untuk membaca [versi bahasa umum](https://github.com/Phanisment/Item-Caster/wiki), di karenakan versi bahasa ini akan sangat telat untuk pembaruan nya.
 >
 > Namun jika ada orang lain yang mau mentranslate bahasa utama ke bahasa ini, aku akan beri izin.
 
