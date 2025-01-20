@@ -26,6 +26,7 @@
   - Aktivator
 - Skill
   - Mekanik
+  - Drop
   - Kondisi
 - [Konfigurasi](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi)
   - [Biasa](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi#konfigurasi)
