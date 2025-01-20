@@ -1,7 +1,7 @@
 # Konfigurasi
-Hanya menjelaskan Konfigurasi biasa.
+Dokumentasi ini menjelaskan cara mengkonfigurasi plugin Item Caster.
 
-`config.yml`
+### File konfigurasi `config.yml`
 ```yml
 # © Phanisment | 2025
 # Thanks for download this plugin, if you has
@@ -22,52 +22,50 @@ abilities:
 ```
 
 > [!TIP]
-> Jika ingin membuat teks berwarna aku saran kan menggunakan format pewarnaan teks dengan memakai api Adventure, kalian bisa lihat apa saja format warna nya [di sini](https://docs.advntr.dev/minimessage/format).
-> 
-> Teks format ini bisa di gunakan di konfigurasi item juga atau di fitur lain nya.
+> Untuk membuat teks berwarna, disarankan menggunakan API Adventure. Lihat format warna yang tersedia [di sini](https://docs.advntr.dev/minimessage/format).
 
-### prefix
-Awalan untuk pesan perintah atau hal lain yang ada di plugin.
+### Konfigurasi Umum 
 
-### test_item
-Konfigurasi untuk mengubah penampilan brang ataupun nama
+`prefix`
+- Awalan yang digunakan untuk pesan perintah atau lainnya di plugin ini.
 
-Konfigurasi ini juga dapat memakai barang di luar dari barang vanilla, lihat [di sini](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi#jenis-barang) untuk lebih jelas nya.
+`test_item`
+- Konfigurasi untuk mengubah tampilan dan nama item.
+- Dapat menggunakan item selain item vanilla. Lihat lebih lanjut [di sini](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi#jenis-barang)
 
-### abilities
-Untuk sekarang hanya untuk menambahkan skill ke deskripsi barang
+`abilities`
+- Menambahkan deskripsi kemampuan pada item.
+Placeholder yang Tersedia:
+- `{skill}`: ini akan mengambil id skill.
+- `{activator}`: ini akan mengambil aktivator dari skill.
+- `{cooldown}`: ini akan mengambil cooldown dari skill.
+- `{power}`: ini akan mengambil kekuatan dari skill.
 
-**Placeholder**
+Cara menggunakan Placeholder Variable:
+- Placeholder Variable digunakan untuk mengambil nilai dari konfigurasi variable yang telah ditentukan.
 
-`{skill}`: ini akan mengambil id skill.
+Format: `{var.<variable_name>}` 
+- `<variable_name>`: Nama variabel yang akan mengambil nilai dari konfigurasi variable.
 
-`{activator}`: ini akan mengambil aktivator dari skill.
-
-`{cooldown}`: ini akan mengambil cooldown dari skill.
-
-`{power}`: ini akan mengambil kekuatan dari skill.
-
-Untuk ini `{var.<variable_name>}` sedikit berbeda
-
-untuk `<variable_name>` akan mengambil value yang ada di konfigurasi `variable`, misal konfigurasi nya seperti ini
-
+Contoh Penggunaan: Jika dalam konfigurasi Anda memiliki entri seperti berikut:
 ```yml
 variable:
   damage: 1
 ```
 
-maka akan seperti ini `{var.damage}`.
+Maka placeholder untuk mengambil nilai `damage` adalah: `{var.damage}`
 
-# Barang
-Ini akan menjelaskan bagaimana struktur konfigurasi barang dari plugin ini bekerja.
+Dengan ini, nilai 1 dari damage akan digunakan di mana pun placeholder `{var.damage}` dipanggil.
 
-## File Konfigurasi
-Konfigurasi ini akan berlokasi di
+# Konfigurasi Item
+Struktur konfigurasi item yang digunakan dalam plugin ini.
+
+## Lokasi File Konfigurasi
 ```
 plugins/ItemCaster/items
 ```
 
-Aturan dari pembuatan file nya sebagi berikut:
+## Aturan Pembuatan File
 - Tidak boleh memiliki jarak di setiap nama file nya dan hanya bisa menggunakan `_` ataupun `-`.
 - Jika extension file nya bukan `.yml` maka akan tidak akan terdeteksi.
 
@@ -76,7 +74,7 @@ Hal apa saja yang bisa kamu lakukan dengan file ini:
 - Setiap file dapat memiliki lebih dari 1 item
 
 ## Format Konfigurasi
-Di bawah ini adalah struktur konfigurasi barang untuk plugin ini.
+Di bawah ini adalah struktur konfigurasi item untuk plugin ini.
 ```yml
 items:
   <item_id>:
@@ -110,7 +108,7 @@ items:
 ```
 
 ## Contoh Konfigurasi
-Ini adalah contoh dari konfigurasi barang.
+Ini adalah contoh dari konfigurasi item.
 ```yml
 items:
   test_item:
@@ -145,40 +143,22 @@ items:
     type: stone
 ```
 
-## Kegunaan
-`<item_id>` 
-- Id dari barang tersebut untuk tersebut.
+## Penjelasan Konfigurasi
+- `<item_id>`: ID unik untuk item.
 
-### type 
-- Jenis dasar barang (misalnya, `STONE`, `DIAMOND_SWORD`).
+- `type`: Jenis dasar item (misalnya, `STONE`, `DIAMOND_SWORD`). Lihat daftar [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
 
-Ini untuk list jenis brang yang ada. [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+- `displayname`: Nama yang ditampilkan untuk item.
 
-### displayname:
-- Nama yang akan di gunakan oleh barang tersebut.
+- `lore`: Menambahkan deskripsi pada item.
 
-### lore:
-- Menambah certia/deskripsi dari barang.
+- `nbt`: Menambahkan NBT kustom pada item. [Lihat wiki NBT](https://minecraft.wiki/w/NBT_format).
 
-### nbt:
-- Kustom NBT yang akan di tambahkan ke barang tersebut.
+- `enchantments`: Menambahkan enchantment pada item. Lihat daftar [Enchantment](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
 
-Jika kamu tidak tau apa itu nbt kamu bisa lihat [wiki di sini](https://minecraft.wiki/w/NBT_format).
+- `attributes`: Menambahkan atribut kustom pada item. Lihat daftar [Attribute](https://jd.papermc.io/paper/1.20.6/org/bukkit/attribute/Attribute.html)
 
-### enchantments:
-- Enchantment dari barang tersebut.
-
-Ini adalah list enchantments yang ada. [Enchantment](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
-
-### attributes:
-- Menambahkan Kustom attributes yang ada di barang tersebut.
-
-Ini adalah list attributes yang ada. [Attribute](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/attribute/Attribute.html)
-
-Jika kamu memakai perangkat lunak PaperMc maka kamu harus lihat yang ini. [Attribute](https://jd.papermc.io/paper/1.20.6/org/bukkit/attribute/Attribute.html)
-
-### hideflags
-- Menyembunyikan Flag yang ada di barang.
+- `hideflags`: Menyembunyikan flag pada item. Lihat daftar [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/ItemMeta.html)
 
 ### abilities:
 - Menambahkan kemampuan di barang tersebut.
