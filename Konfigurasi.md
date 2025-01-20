@@ -38,9 +38,13 @@ Konfigurasi ini juga dapat memakai barang di luar dari barang vanilla, lihat [di
 Untuk sekarang hanya untuk menambahkan skill ke deskripsi barang
 
 **Placeholder**
+
 `{skill}`: ini akan mengambil id skill.
+
 `{activator}`: ini akan mengambil aktivator dari skill.
+
 `{cooldown}`: ini akan mengambil cooldown dari skill.
+
 `{power}`: ini akan mengambil kekuatan dari skill.
 
 Untuk ini `{var.<variable_name>}` sedikit berbeda
