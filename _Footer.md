@@ -17,6 +17,8 @@
 
 - [Utama](https://github.com/Phanisment/Item-Caster/wiki/Utama)
 - Kemampuan
+  - Variable
+  - Aktivator
 - Konfigurasi
   - Biasa
   - [Barang](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi-Item)
