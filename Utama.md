@@ -28,6 +28,8 @@ Alias dari printah `/ItemCaster` adalah sebagai berikut
 `/ic test <skill> <activator> [-c <jumlah>] [-p <jumlah>]` - Memberikan item untuk testing skill melewati item untuk argumen `-c` dan `-p` adalah Cooldown dan Power, yang akan menentukan cooldown atau kekuatan dari skill tersebut.
 
 **Alias Perintah(Command Aliases)**
+---
+Untuk perintah alias tidak akan muncul di tab completion.
 - `/ic reload`: `/ic r`
 - `/ic get`: `/ic g`
 - `/ic test`: `/ic t`
