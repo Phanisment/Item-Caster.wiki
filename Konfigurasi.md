@@ -37,6 +37,23 @@ Konfigurasi ini juga dapat memakai barang di luar dari barang vanilla, lihat [di
 ### abilities
 Untuk sekarang hanya untuk menambahkan skill ke deskripsi barang
 
+**Placeholder**
+`{skill}`: ini akan mengambil id skill.
+`{activator}`: ini akan mengambil aktivator dari skill.
+`{cooldown}`: ini akan mengambil cooldown dari skill.
+`{power}`: ini akan mengambil kekuatan dari skill.
+
+Untuk ini `{var.<variable_name>}` sedikit berbeda
+
+untuk `<variable_name>` akan mengambil value yang ada di konfigurasi `variable`, misal konfigurasi nya seperti ini
+
+```yml
+variable:
+  damage: 1
+```
+
+maka akan seperti ini `{var.damage}`.
+
 # Barang
 Ini akan menjelaskan bagaimana struktur konfigurasi barang dari plugin ini bekerja.
 
