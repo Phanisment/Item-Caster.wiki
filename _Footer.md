@@ -1,18 +1,24 @@
 <details open><summary>General Language</summary>
 
 - Main
+- Item Ability
+  - Variable
+  - Activator
 - Configuration
   - Basic
   - Item
-- Use of NBT
+  - Compatible
+- Use NBT
 
 </details>
 
 <details close><summary>Indonesia Version</summary>
 
 - [Utama](https://github.com/Phanisment/Item-Caster/wiki/Utama)
+- Kemampuan Barang
 - Konfigurasi
   - Biasa
-  - [Item](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi-Item)
-- Penggunaan NBT
+  - [Barang](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi-Item)
+  - Kompatibel
+- Menggunakan NBT
 </details>
