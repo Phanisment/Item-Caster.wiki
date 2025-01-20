@@ -25,9 +25,9 @@
 - Skill
   - Mekanik
   - Kondisi
-- Konfigurasi
-  - Biasa
+- [Konfigurasi](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi)
+  - [Biasa](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi#konfigurasi)
   - [Barang](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi-Item)
-  - Kompatibel
+  - [Kompatibel](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi#kompatibilitas)
 - Menggunakan NBT
 </details>
