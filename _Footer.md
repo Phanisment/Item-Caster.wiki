@@ -1,5 +1,5 @@
 **Supported Language**
-<details open><summary>General Language</summary>
+<details open><summary>General</summary>
 
 - Main
 - Ability
@@ -16,7 +16,7 @@
 
 </details>
 
-<details close><summary>Indonesia Version</summary>
+<details close><summary>Indonesia</summary>
 
 - [Utama](https://github.com/Phanisment/Item-Caster/wiki/Utama)
 - Kemampuan
