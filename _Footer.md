@@ -5,6 +5,9 @@
 - Ability
   - Variable
   - Activator
+- Skill
+  - Mechanic
+  - Condition
 - Configuration
   - Basic
   - Item
@@ -19,6 +22,9 @@
 - Kemampuan
   - Variable
   - Aktivator
+- Skill
+  - Mekanik
+  - Kondisi
 - Konfigurasi
   - Biasa
   - [Barang](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi-Item)
