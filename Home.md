@@ -28,7 +28,6 @@ Command Aliases for `/itemcaster`:
 `/ic test <skill> <activator> [-c <jumlah>] [-p <jumlah>] [-v <key>:<value>]`
 - Give test item that have flag like `-c`, `-p`, and `-v`. for testing the skill with item.
 
-**Argument Aliases**
 For aliass argument, will not showing on the tab completion.
 - `/ic reload`: `/ic r`
 - `/ic get`: `/ic g`
