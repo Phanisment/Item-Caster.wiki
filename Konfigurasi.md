@@ -169,7 +169,7 @@ items:
 
 - `enchantments`: Menambahkan enchantment pada item. Lihat daftar [Enchantment](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
 
-- `attributes`: Menambahkan atribut kustom pada item. Lihat daftar [Attribute](https://jd.papermc.io/paper/1.20.6/org/bukkit/attribute/Attribute.html)
+- `attributes`: Menambahkan atribut kustom pada item. Lihat daftar [Attribute](https://jd.papermc.io/paper/1.20.6/org/bukkit/attribute/Attribute.html), dan [EquipmentSlot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/EquipmentSlot.html).
 
 - `hideflags`: Menyembunyikan flag pada item. Lihat daftar [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/ItemMeta.html)
 
