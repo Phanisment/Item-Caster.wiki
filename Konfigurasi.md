@@ -7,7 +7,7 @@ Dokumentasi ini menjelaskan cara mengkonfigurasi plugin Item Caster.
 # Thanks for download this plugin, if you has
 # questions or error, just ask me in discord.
 
-# Recomemend to check the wiki this plugin:
+# Recommend to check the wiki this plugin:
 # https://github.com/Phanisment/Item-Caster/wiki
 
 # The prefix message this plugin.
