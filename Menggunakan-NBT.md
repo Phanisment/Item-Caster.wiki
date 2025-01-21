@@ -1,4 +1,4 @@
-Bagain ini akan menjelaskan bagaimana menggunakan nbt dan bukan konfigurasi yang aku buat.
+Bagain ini akan menjelaskan bagaimana menggunakan nbt dan bukan konfigurasi.
 
 ## Struktur
 ```json5
