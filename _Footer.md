@@ -1,9 +1,9 @@
 **Supported Language**
 <details open><summary>General</summary>
 
-- Main
-  - Command
-  - Permission
+- [Main](https://github.com/Phanisment/Item-Caster/wiki)
+  - [Command](https://github.com/Phanisment/Item-Caster/wiki#command)
+  - [Permission](https://github.com/Phanisment/Item-Caster/wiki#permissions)
 - Ability
   - Variable
   - Activator
