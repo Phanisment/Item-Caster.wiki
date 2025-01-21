@@ -24,8 +24,8 @@
 - Kemampuan
   - Variable
   - Aktivator
-- Skill
-  - Mekanik
+- [Keahlian](https://github.com/Phanisment/Item-Caster/wiki/Keahlian)
+  - [Mekanik](https://github.com/Phanisment/Item-Caster/wiki/Keahlian#mekanik)
   - Drop
   - Kondisi
 - [Konfigurasi](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi)
