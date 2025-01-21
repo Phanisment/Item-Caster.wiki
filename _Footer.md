@@ -2,12 +2,15 @@
 <details open><summary>General</summary>
 
 - Main
+  - Command
+  - Permission
 - Ability
   - Variable
   - Activator
 - Skill
-  - Mechanic
-  - Condition
+  - Mechanics
+  - Drops
+  - Conditions
 - Configuration
   - Basic
   - Item
