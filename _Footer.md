@@ -32,5 +32,5 @@
   - [Biasa](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi#konfigurasi)
   - [Barang](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi-Item)
   - [Kompatibel](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi#kompatibilitas)
-- Menggunakan NBT
+- [Menggunakan NBT](https://github.com/Phanisment/Item-Caster/wiki/Menggunakan-NBT)
 </details>
