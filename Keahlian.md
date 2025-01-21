@@ -23,3 +23,5 @@ Menambahkan Enchantment di item.
 Skills:
 - addEnchantment{s=HAND;e=KNOCKBACK;l=0} @self
 ```
+
+## Kondisi
