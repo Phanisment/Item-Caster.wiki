@@ -173,8 +173,7 @@ items:
 
 - `hideflags`: Menyembunyikan flag pada item. Lihat daftar [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/ItemMeta.html)
 
-`abilities`
-- Menambahkan kemampuan pada item. Lihat detail nya [di sini]().
+- `abilities`: Menambahkan kemampuan pada item. Lihat detail nya [di sini]().
 
 # Kompatibilitas
 Fitur yang memerlukan plugin lain untuk berfungsi.
