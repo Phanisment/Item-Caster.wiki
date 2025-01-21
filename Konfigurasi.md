@@ -1,7 +1,7 @@
 # Konfigurasi
 Dokumentasi ini menjelaskan cara mengkonfigurasi plugin Item Caster.
 
-### File konfigurasi `config.yml`
+## File konfigurasi `config.yml`
 ```yml
 # © Phanisment | 2025
 # Thanks for download this plugin, if you has
@@ -33,7 +33,7 @@ abilities:
 > [!TIP]
 > Untuk membuat teks berwarna, disarankan menggunakan API Adventure. Lihat format warna yang tersedia [di sini](https://docs.advntr.dev/minimessage/format).
 
-### Konfigurasi Umum 
+## Konfigurasi Umum 
 
 `prefix`
 - Awalan yang digunakan untuk pesan perintah atau lainnya di plugin ini.
