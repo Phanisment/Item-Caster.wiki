@@ -12,7 +12,7 @@ This section will explain the NBT not the Configuration
 }
 ```
 
-For `test_item` ignore it because this is just marking if this item is from test command.
+For `test_item` ignore it, because this is just marking if this item is from test command.
 
 Example:
 ```json5
@@ -45,4 +45,4 @@ Have argument like `cooldown`, `power`, `variable`, and `signal`.
 `show_cooldown`
 - Displays the remaining cooldown time as an action bar message (`true` or `false`).
 
-For more detail  see [in here]().
+For more detail  see [in here](https://github.com/Phanisment/Item-Caster/wiki/Ability).

@@ -183,7 +183,7 @@ items:
 
 - `hide_flags`: Hide the flag at item. See list [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/ItemMeta.html)
 
-- `abilities`: Add skill or abilities in the item. See the details [in here]().
+- `abilities`: Add skill or abilities in the item. See the details [in here](https://github.com/Phanisment/Item-Caster/wiki/Ability).
 
 # Compatibility
 Feature that need other plugin to work.
