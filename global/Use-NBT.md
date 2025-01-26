@@ -19,9 +19,10 @@ Example:
 /give @s stick{
   ItemCaster: {
     Abilities: [
-      {skill:"Test", activator:"right_click"},
-      {skill:"Slash", activator:"left_click", variable: {damage:1}},
-      {skill:"Test", activator:"signal", signal:"Test"}
+      {skill:"Example", activator:"right_click"},
+      {skill:"Example", activator:"left_click", variable: {damage:1}},
+      {skill:"Example", activator:"signal", signal:"Test"},
+      {skill:"Example", activator:"damaged", cooldown:400, show_cooldown: true}
     ]
   }
 }
@@ -40,5 +41,8 @@ Have argument like `cooldown`, `power`, `variable`, and `signal`.
 
 `signal`
 - If the activator is `signal`, this argument will used for equal condition, like if the event signal is `A` and singnal argument is `A` too then the skill is casted.
+
+`show_cooldown`
+- Displays the remaining cooldown time as an action bar message (`true` or `false`).
 
 For more detail  see [in here]().

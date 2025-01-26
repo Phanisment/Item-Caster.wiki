@@ -92,9 +92,9 @@ Here the example of configuration structure the item
 items:
   <item_id>:
     type: <item_type>
-    displayname: "<display_name>"
+    display_name: "<display_name>"
     unbreakable: <true_or_false>
-    modeldata: <model_data_value>
+    model_data: <model_data_value>
     lore:
     - "<lore_line_1>"
     - "<lore_line_2>"
@@ -106,7 +106,7 @@ items:
     - <enchantment> <level>
     attributes:
     - <attribute_name> <value> <slot>
-    hideflags:
+    hide_flags:
     - <flag_name>
     abilities:
     - skill: <skill_name>
@@ -115,6 +115,7 @@ items:
       power: <damage_multiplier>
       signal: <signal_name>
       show_in_lore: <true_or_false>
+      show_cooldown: <true_or_false>
       variabel:
         <variabel_name>: <variabel_value>
   <item id>:
@@ -127,9 +128,9 @@ This is example the configuration item.
 items:
   test_item:
     type: stone
-    displayname: "Test Item"
+    display_name: "Test Item"
     unbreakable: true
-    modeldata: 1
+    model_data: 1
     lore:
     - "This is a test item."
     - "It has custom abilities!"
@@ -141,7 +142,7 @@ items:
     - sharpness 1
     attributes:
     - attack_speed 6 hand
-    hideflags:
+    hide_flags:
     - HIDE_UNBREAKABLE
     abilities:
     - skill: slash
@@ -152,6 +153,7 @@ items:
     - skill: berserk
       activator: damaged
       cooldown: 20
+      show_cooldown: true
       power: 2
     - skill: poison
       activator: signal
@@ -165,7 +167,11 @@ items:
 
 - `type`: The type item (e.g. `STONE`, `DIAMOND_SWORD`). See list [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
 
-- `displayname`: Displayed Name of the item.
+- `display_name`: Displayed Name of the item.
+
+- `model_id`: The model of item.
+
+- `unbreakable`: Make the item unbreak.
 
 - `lore`: Add description the item.
 
@@ -175,7 +181,7 @@ items:
 
 - `attributes`: Add custom attributes item. See list [Attribute](https://jd.papermc.io/paper/1.20.6/org/bukkit/attribute/Attribute.html), and [EquipmentSlot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/EquipmentSlot.html).
 
-- `hideflags`: Hide the flag at item. See list [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/ItemMeta.html)
+- `hide_flags`: Hide the flag at item. See list [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/ItemMeta.html)
 
 - `abilities`: Add skill or abilities in the item. See the details [in here]().
 

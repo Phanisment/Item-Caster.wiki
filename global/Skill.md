@@ -52,14 +52,17 @@ Change type the item.
 
 **Example**
 ```yml
+Skills:
 - setitemtype{t=STONE} @self
 ```
+
+## Drops
 
 ## Conditions
 
 |Condition|Type|Description|
 |---|---|---|
-|[AttackCooldown]()|Entity|Checks if caster attack is cooldown|
+|AttackCooldown|Entity|Checks if caster attack is cooldown|
 
 ### Attack Cooldown
 This condition check if player attack cooldown is cooldown or not.

@@ -5,6 +5,7 @@
   - [Command](https://github.com/Phanisment/Item-Caster/wiki#command)
   - [Permission](https://github.com/Phanisment/Item-Caster/wiki#permissions)
 - Ability
+  - Basic
   - Variable
   - Activator
 - Skill
@@ -37,3 +38,6 @@
   - [Kompatibel](https://github.com/Phanisment/Item-Caster/wiki/Konfigurasi#kompatibilitas)
 - [Menggunakan NBT](https://github.com/Phanisment/Item-Caster/wiki/Menggunakan-NBT)
 </details>
+
+Use this if you use older version this plugin.
+- [Older Version]()

@@ -91,9 +91,9 @@ Di bawah ini adalah struktur konfigurasi item untuk plugin ini.
 items:
   <item_id>:
     type: <item_type>
-    displayname: "<display_name>"
+    display_name: "<display_name>"
     unbreakable: <true_or_false>
-    modeldata: <model_data_value>
+    model_data: <model_data_value>
     lore:
     - "<lore_line_1>"
     - "<lore_line_2>"
@@ -105,7 +105,7 @@ items:
     - <enchantment> <level>  
     attributes:
     - <attribute_name> <value> <slot>
-    hideflags:
+    hide_flags:
     - <flag_name>
     abilities:
     - skill: <skill_name>
@@ -114,6 +114,7 @@ items:
       power: <damage_multiplier>
       signal: <signal_name>
       show_in_lore: <true_or_false>
+      show_cooldown: <true_or_false>
       variabel:
         <variabel_name>: <variabel_value>
   <item id>:
@@ -128,7 +129,7 @@ items:
     type: stone
     displayname: "Test Item"
     unbreakable: true
-    modeldata: 1
+    model_data: 1
     lore:
     - "This is a test item."
     - "It has custom abilities!"
@@ -161,7 +162,11 @@ items:
 
 - `type`: Jenis dasar item (misalnya, `STONE`, `DIAMOND_SWORD`). Lihat daftar [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
 
-- `displayname`: Nama yang ditampilkan untuk item.
+- `display_name`: Nama yang ditampilkan untuk item.
+
+- `model_data`: Model yang akan di gunakan.
+
+- `unbreakable`: Membuat item tidak bisa hancur.
 
 - `lore`: Menambahkan deskripsi pada item.
 
@@ -171,7 +176,7 @@ items:
 
 - `attributes`: Menambahkan atribut kustom pada item. Lihat daftar [Attribute](https://jd.papermc.io/paper/1.20.6/org/bukkit/attribute/Attribute.html), dan [EquipmentSlot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/EquipmentSlot.html).
 
-- `hideflags`: Menyembunyikan flag pada item. Lihat daftar [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/ItemMeta.html)
+- `hide_flags`: Menyembunyikan flag pada item. Lihat daftar [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/ItemMeta.html)
 
 - `abilities`: Menambahkan kemampuan pada item. Lihat detail nya [di sini]().
 
