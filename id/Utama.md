@@ -36,12 +36,14 @@ Alias dari printah `/itemcaster` adalah sebagai berikut
 `/ic test <skill> <activator> [-c <jumlah>] [-p <jumlah>] [-v <key>:<value>]`
 - Memberikan item untuk testing skill melewati item untuk argumen `-c`, `-p`, dan `-v`. adalah Cooldown, Power dan Variabel. yang akan menentukan cooldown atau kekuatan dari skill tersebut.
 
-**Alias Perintah(Command Aliases)**
----
-Untuk perintah alias tidak akan muncul di tab completion.
+`/ic hand <set/remove/removeAll> [skill] [activator]`
+- Menjalankan Skill MythicMobs tanpa item.
+
+Untuk perintah alias, tidak akan muncul di tab completion.
 - `/ic reload`: `/ic r`
 - `/ic get`: `/ic g`
 - `/ic test`: `/ic t`
+- `/ic hand`: `/ic h`
 
 ## Izin(Permissions)
 `itemcaster.admin`
