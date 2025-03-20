@@ -181,7 +181,7 @@ items:
 
 - `attributes`: Add custom attributes item. See list [Attribute](https://jd.papermc.io/paper/1.20.6/org/bukkit/attribute/Attribute.html), and [EquipmentSlot](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/EquipmentSlot.html).
 
-- `hide_flags`: Hide the flag at item. See list [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/meta/ItemMeta.html)
+- `hide_flags`: Hide the flag at item. See list [ItemFlag](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html)
 
 - `abilities`: Add skill or abilities in the item. See the details [in here](https://github.com/Phanisment/Item-Caster/wiki/Ability).
 
